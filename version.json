@@ -1,7 +1,7 @@
 {
-  "code": 115,
-  "name": "1.0.15",
-  "file": "OBD-Deck-1.0.15.apk",
-  "sha256": "293bdeccd3bf3b7f4bd30eac457f82cc836c57a807a210bda34f930417d562c3",
-  "notes": "Corrige las barritas blancas que aparecían entre las ventanas."
+  "code": 116,
+  "name": "1.1.0",
+  "file": "OBD-Deck-1.1.0.apk",
+  "sha256": "d141e6728ffa8cc5a46ac5ed2a8b755d1857846528382e8d67d353b8c55632d7",
+  "notes": "Reproductor de video propio: MKV, AVI, MPG, MOV, MP4 y más, con aleatorio, pendrive y memoria. Sigue andando al tocar Maps. Se elige en Ajustes, Recuadros, App. Esta descarga pesa 24 MB."
 }
