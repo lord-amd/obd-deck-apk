@@ -1,7 +1,7 @@
 {
-  "code": 114,
-  "name": "1.0.14",
-  "file": "OBD-Deck-1.0.14.apk",
-  "sha256": "24092fba176408334ddc783c53ee5def5b3034a337b9565c469e8f172f52cd45",
-  "notes": "Animaciones al maximizar y volver (zoom o deslizar) y selector de las animaciones de Android, en Ajustes, Aspecto."
+  "code": 115,
+  "name": "1.0.15",
+  "file": "OBD-Deck-1.0.15.apk",
+  "sha256": "293bdeccd3bf3b7f4bd30eac457f82cc836c57a807a210bda34f930417d562c3",
+  "notes": "Corrige las barritas blancas que aparecían entre las ventanas."
 }
