@@ -1,7 +1,7 @@
 {
-  "code": 106,
-  "name": "1.0.6",
-  "file": "OBD-Deck-1.0.6.apk",
-  "sha256": "0bc9cd2d8ab123c8ebc97ab6bd31f997db6a431fd5e1591729049c27d52a2b9a",
-  "notes": "Vuelve mejor después de Android Auto u otra app. Botón para bloquear Android Auto en Ajustes."
+  "code": 107,
+  "name": "1.0.7",
+  "file": "OBD-Deck-1.0.7.apk",
+  "sha256": "8d22ef60f65e9da61c151c036d720c50f13490ff4ccca1f71478cdf84c923fec",
+  "notes": "Botón de pantalla completa (⤢ y ◀ para volver) y botón para reiniciar la radio (⏻, dos toques)."
 }
