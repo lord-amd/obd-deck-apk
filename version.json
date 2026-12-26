@@ -1,7 +1,7 @@
 {
-  "code": 108,
-  "name": "1.0.8",
-  "file": "OBD-Deck-1.0.8.apk",
-  "sha256": "59b43e9e932bf282b6dd1aeee6ed0ed224c0308bde6178066fd583b41f846f94",
-  "notes": "Se puede cargar un paquete de voz propio (.zip) en Ajustes, Alarmas y voz."
+  "code": 109,
+  "name": "1.0.9",
+  "file": "OBD-Deck-1.0.9.apk",
+  "sha256": "aa605493b85be36747c6ae79b9845244495273fd7b9069e8b422b0dc5b86c062",
+  "notes": "Ventanas sin marco en pantalla completa, botones flotantes en el mapa, el botón físico Atrás vuelve al launcher y Maps abre en perspectiva."
 }
