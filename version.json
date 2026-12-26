@@ -1,7 +1,7 @@
 {
-  "code": 107,
-  "name": "1.0.7",
-  "file": "OBD-Deck-1.0.7.apk",
-  "sha256": "8d22ef60f65e9da61c151c036d720c50f13490ff4ccca1f71478cdf84c923fec",
-  "notes": "Botón de pantalla completa (⤢ y ◀ para volver) y botón para reiniciar la radio (⏻, dos toques)."
+  "code": 108,
+  "name": "1.0.8",
+  "file": "OBD-Deck-1.0.8.apk",
+  "sha256": "59b43e9e932bf282b6dd1aeee6ed0ed224c0308bde6178066fd583b41f846f94",
+  "notes": "Se puede cargar un paquete de voz propio (.zip) en Ajustes, Alarmas y voz."
 }
