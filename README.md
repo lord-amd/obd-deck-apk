@@ -2,4 +2,4 @@
 
 Acá solo está el instalador (APK) de OBD Deck y `version.json`, que la app consulta para actualizarse sola.
 
-[Bajar la última versión: 1.0.12](OBD-Deck-1.0.12.apk)
+[Bajar la última versión: 1.0.13](OBD-Deck-1.0.13.apk)

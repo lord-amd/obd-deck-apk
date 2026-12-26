@@ -1,7 +1,7 @@
 {
-  "code": 112,
-  "name": "1.0.12",
-  "file": "OBD-Deck-1.0.12.apk",
-  "sha256": "eb3d48fc52f0deacb37285d9d3af05a92e87877e8417d1f3e9f74252612aaed7",
-  "notes": "Sin marcos en las apps, esquinas redondeadas con borde sutil y los cuatro botones parejos, con flecha de reinicio."
+  "code": 113,
+  "name": "1.0.13",
+  "file": "OBD-Deck-1.0.13.apk",
+  "sha256": "77650049cb98d936a1b06f3c527bb864d961d2cd95fe49bb6c0ace899e3e79d2",
+  "notes": "Maps satelital cuando hay internet. Sin marcos, esquinas redondeadas con borde sutil y botones parejos."
 }
