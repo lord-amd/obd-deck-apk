@@ -1,7 +1,7 @@
 {
-  "code": 111,
-  "name": "1.0.11",
-  "file": "OBD-Deck-1.0.11.apk",
-  "sha256": "b5fe1be7b27a4c737f58ff70e8682fc7d33dcf2246e5ae6df3318d968ee120fd",
-  "notes": "Esquinas redondeadas y borde sutil en las apps y en los datos del auto. Incluye la corrección de los marcos."
+  "code": 112,
+  "name": "1.0.12",
+  "file": "OBD-Deck-1.0.12.apk",
+  "sha256": "eb3d48fc52f0deacb37285d9d3af05a92e87877e8417d1f3e9f74252612aaed7",
+  "notes": "Sin marcos en las apps, esquinas redondeadas con borde sutil y los cuatro botones parejos, con flecha de reinicio."
 }
