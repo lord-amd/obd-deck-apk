@@ -1,7 +1,7 @@
 {
-  "code": 113,
-  "name": "1.0.13",
-  "file": "OBD-Deck-1.0.13.apk",
-  "sha256": "77650049cb98d936a1b06f3c527bb864d961d2cd95fe49bb6c0ace899e3e79d2",
-  "notes": "Maps satelital cuando hay internet. Sin marcos, esquinas redondeadas con borde sutil y botones parejos."
+  "code": 114,
+  "name": "1.0.14",
+  "file": "OBD-Deck-1.0.14.apk",
+  "sha256": "24092fba176408334ddc783c53ee5def5b3034a337b9565c469e8f172f52cd45",
+  "notes": "Animaciones al maximizar y volver (zoom o deslizar) y selector de las animaciones de Android, en Ajustes, Aspecto."
 }
