@@ -1,2 +1,5 @@
-# obd-deck-apk
-App OBD para el auto
+# OBD Deck: descargas
+
+Acá solo está el instalador (APK) de OBD Deck y `version.json`, que la app consulta para actualizarse sola.
+
+[Bajar la última versión: 1.0.6](OBD-Deck-1.0.6.apk)
