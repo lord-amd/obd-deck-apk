@@ -1,7 +1,7 @@
 {
-  "code": 110,
-  "name": "1.0.10",
-  "file": "OBD-Deck-1.0.10.apk",
-  "sha256": "8b8465f75c23238de95caad9a7bae0ce128bcc883aa7abb00f2736d0b5c0b4ff",
-  "notes": "Corrige los marcos que seguían apareciendo en pantalla completa. Maps entra antes en perspectiva."
+  "code": 111,
+  "name": "1.0.11",
+  "file": "OBD-Deck-1.0.11.apk",
+  "sha256": "b5fe1be7b27a4c737f58ff70e8682fc7d33dcf2246e5ae6df3318d968ee120fd",
+  "notes": "Esquinas redondeadas y borde sutil en las apps y en los datos del auto. Incluye la corrección de los marcos."
 }
