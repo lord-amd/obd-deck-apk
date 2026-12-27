@@ -1,7 +1,7 @@
 {
-  "code": 144,
-  "name": "1.6.4",
-  "file": "OBD-Deck-1.6.4.apk",
-  "sha256": "072cda5fdb1764a13bd22ba37c779d76b381c329f4f0adc63b4a1a4c58cbfb36",
-  "notes": "Arranque: escucha tu nombre enseguida, aunque el reconocimiento todavía esté cargando. Si la radio abre sola su app de música, la cierra y sigue con la bienvenida. Si el micrófono está ocupado o mudo, insiste y dice por qué."
+  "code": 145,
+  "name": "1.6.5",
+  "file": "OBD-Deck-1.6.5.apk",
+  "sha256": "e77e5da065783390acd311ea795e4dcc9fb4b34129f75809bc5cbfdfb5e6c217",
+  "notes": "Ajustes, Voz: el oído y el micrófono están siempre a la vista, con su estado y un botón Probar que muestra si te escucha y qué entendió. Incluye los arreglos del arranque de la 1.6.4."
 }
