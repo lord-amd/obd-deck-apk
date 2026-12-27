@@ -1,7 +1,7 @@
 {
-  "code": 143,
-  "name": "1.6.3",
-  "file": "OBD-Deck-1.6.3.apk",
-  "sha256": "d3497d652a6af10e49d7530d8aeca416d2411ea74218bf6042f09a24afcdf7f6",
-  "notes": "Maps oscuro por defecto: pide el modo noche de Android y el mapa común en lugar del satelital. Se cambia en Ajustes, Aspecto de Maps: Oscuro, Satelital o Mapa común."
+  "code": 144,
+  "name": "1.6.4",
+  "file": "OBD-Deck-1.6.4.apk",
+  "sha256": "072cda5fdb1764a13bd22ba37c779d76b381c329f4f0adc63b4a1a4c58cbfb36",
+  "notes": "Arranque: escucha tu nombre enseguida, aunque el reconocimiento todavía esté cargando. Si la radio abre sola su app de música, la cierra y sigue con la bienvenida. Si el micrófono está ocupado o mudo, insiste y dice por qué."
 }
