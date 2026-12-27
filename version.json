@@ -1,7 +1,7 @@
 {
-  "code": 142,
-  "name": "1.6.2",
-  "file": "OBD-Deck-1.6.2.apk",
-  "sha256": "c555d13c6299906ae4759d1b3056b1bfe3d7384e9acbc0a36cddd6b31389fe00",
-  "notes": "Bienvenida: pregunta tu nombre a los 5 segundos de música, sin esperar a que termine. La lista de nombres aparece solo si tocás el botón Lista. El permiso del micrófono ya no puede trabar el arranque."
+  "code": 143,
+  "name": "1.6.3",
+  "file": "OBD-Deck-1.6.3.apk",
+  "sha256": "d3497d652a6af10e49d7530d8aeca416d2411ea74218bf6042f09a24afcdf7f6",
+  "notes": "Maps oscuro por defecto: pide el modo noche de Android y el mapa común en lugar del satelital. Se cambia en Ajustes, Aspecto de Maps: Oscuro, Satelital o Mapa común."
 }
