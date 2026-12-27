@@ -1,7 +1,7 @@
 {
-  "code": 130,
-  "name": "1.5.0",
-  "file": "OBD-Deck-1.5.0.apk",
-  "sha256": "7c7071b373525857b34d50d2e386a4efc036d731fbd049af3ef6cb68e3ff94da",
-  "notes": "Radio FM propia (reemplaza a la de fábrica, que ya no arranca sola). Volver con Inicio o Atrás desde Ajustes u otra app funciona. Deslizar desde el borde de arriba abre el menú de Android. Agrandar un reproductor lo pone a sonar. Más liviana."
+  "code": 140,
+  "name": "1.6.0",
+  "file": "OBD-Deck-1.6.0.apk",
+  "sha256": "78bcb14c995dc9af3f65f681ceea9b9b33b0fed9016a21b0e015db83066e2b96",
+  "notes": "Voz completa grabada, con el nombre de quien maneja. Bienvenida al arrancar: música, pregunta tu nombre y te reconoce por voz sin internet. Dice los datos al tocarlos. Opciones para la voz con música, radio, video u otra app sonando."
 }
