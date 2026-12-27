@@ -1,7 +1,7 @@
 {
-  "code": 119,
-  "name": "1.4.0",
-  "file": "OBD-Deck-1.4.0.apk",
-  "sha256": "0eb7e8a7e5f60be5bde41c2279d88620ee0ba58666ee00756964d4ee5545bde7",
+  "code": 120,
+  "name": "1.4.1",
+  "file": "OBD-Deck-1.4.1.apk",
+  "sha256": "78d2280fa9690729c867e971a6f7aee947840959db497f8d7b47c3283205f2c6",
   "notes": "Una sola app suena a la vez: las demás quedan mudas hasta que las elijas. La radio ya no arranca sola: queda como botón. Alarma de motor en 110 grados. Se cambia en Ajustes, Sonido. Pesa 24 MB."
 }
