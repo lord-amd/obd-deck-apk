@@ -1,7 +1,7 @@
 {
-  "code": 140,
-  "name": "1.6.0",
-  "file": "OBD-Deck-1.6.0.apk",
-  "sha256": "78bcb14c995dc9af3f65f681ceea9b9b33b0fed9016a21b0e015db83066e2b96",
-  "notes": "Voz completa grabada, con el nombre de quien maneja. Bienvenida al arrancar: música, pregunta tu nombre y te reconoce por voz sin internet. Dice los datos al tocarlos. Opciones para la voz con música, radio, video u otra app sonando."
+  "code": 141,
+  "name": "1.6.1",
+  "file": "OBD-Deck-1.6.1.apk",
+  "sha256": "36cae73acfbd3e820cbfda260af688485c96e3a69b265435c9f9ac8fc93b102c",
+  "notes": "Bienvenida nueva: ecualizador de leds que se mueve con la voz y letra de videojuego de los 80. El aro queda como opción en Ajustes, Voz."
 }
