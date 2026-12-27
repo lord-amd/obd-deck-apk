@@ -1,7 +1,7 @@
 {
-  "code": 145,
-  "name": "1.6.5",
-  "file": "OBD-Deck-1.6.5.apk",
-  "sha256": "e77e5da065783390acd311ea795e4dcc9fb4b34129f75809bc5cbfdfb5e6c217",
-  "notes": "Ajustes, Voz: el oído y el micrófono están siempre a la vista, con su estado y un botón Probar que muestra si te escucha y qué entendió. Incluye los arreglos del arranque de la 1.6.4."
+  "code": 146,
+  "name": "1.6.6",
+  "file": "OBD-Deck-1.6.6.apk",
+  "sha256": "40605e3e8da8dd70bc09a6ac44d3313be540bb272cbbd6b2a3df7acc5dc61e99",
+  "notes": "Maps abre por defecto en satelital, modo noche y modo manejo en 3D, y queda así hasta que lo cambies en Ajustes, Aspecto de Maps. Nuevo: Atenuar el mapa, apagado de fábrica."
 }
