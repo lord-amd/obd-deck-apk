@@ -1,7 +1,7 @@
 {
-  "code": 116,
-  "name": "1.1.0",
-  "file": "OBD-Deck-1.1.0.apk",
-  "sha256": "d141e6728ffa8cc5a46ac5ed2a8b755d1857846528382e8d67d353b8c55632d7",
-  "notes": "Reproductor de video propio: MKV, AVI, MPG, MOV, MP4 y más, con aleatorio, pendrive y memoria. Sigue andando al tocar Maps. Se elige en Ajustes, Recuadros, App. Esta descarga pesa 24 MB."
+  "code": 117,
+  "name": "1.2.0",
+  "file": "OBD-Deck-1.2.0.apk",
+  "sha256": "c4cbf0e5f1bcd8a0fd3e653194c5cc6e234aec39734d4583549ceaf29ed83bd6",
+  "notes": "Reproductor de música propio: FLAC, WAV, MP3, OGG y más, con tapas, artistas, álbumes, aleatorio y ecualizador. Se elige en Ajustes, Recuadros, App. Pesa 24 MB."
 }
