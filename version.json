@@ -1,7 +1,7 @@
 {
-  "code": 147,
-  "name": "1.6.7",
-  "file": "OBD-Deck-1.6.7.apk",
-  "sha256": "b0a33064986c7f28009dc09d7e78257be51a0573bcb64ef9bd335b3d08a867d0",
-  "notes": "La música de inicio se escucha desde el segundo cero. Nuevo: sonido ambiente cuando no suena nada, con tu archivo, los minutos que quieras y apagable. Nuevo: abrir y cerrar el acceso por wifi (ADB) en Ajustes, Seguridad."
+  "code": 148,
+  "name": "1.6.8",
+  "file": "OBD-Deck-1.6.8.apk",
+  "sha256": "4a323643e478c19ff1416de0191553d4fb33993f36bee8508a1ecaa539549aa5",
+  "notes": "Cierra YouTube cuando queda de fondo sin usarse, así no le saca procesador a Maps. No lo toca si está a la vista, en un recuadro o sonando. Se apaga en Ajustes → Permisos y sistema."
 }
