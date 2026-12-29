@@ -1,7 +1,7 @@
 {
-  "code": 151,
-  "name": "1.8.1",
-  "file": "OBD-Deck-1.8.1.apk",
-  "sha256": "e3add85bad652c974891c6c6c54fd74fcc7b25d2eb6492fa5c8716f21cf1ade4",
-  "notes": "Con la marcha atrás puesta el launcher no dibuja nada sobre la cámara. Maps ya no queda encima de otras apps y se cierra antes de actualizar."
+  "code": 152,
+  "name": "1.9.0",
+  "file": "OBD-Deck-1.9.0.apk",
+  "sha256": "7e88934123b038caeffd1a81460425167f7891f4357ad830b3be9ad6e53bced7",
+  "notes": "Botón de resumen de problemas: fallas del motor, mezcla, batería, alternador y service. Ocho datos nuevos para agregar. Maps ya no queda encima de Ajustes."
 }
