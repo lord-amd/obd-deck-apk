@@ -1,7 +1,7 @@
 {
-  "code": 150,
-  "name": "1.8.0",
-  "file": "OBD-Deck-1.8.0.apk",
-  "sha256": "d9766a4b2f80afedcb5bdeb8a42d82572312ff7413b919cf57f5291941aecea8",
-  "notes": "Un perfil para cada conductor: al decir tu nombre vuelven tus colores, apps, datos, brillo y música. Los cambios se guardan solos."
+  "code": 151,
+  "name": "1.8.1",
+  "file": "OBD-Deck-1.8.1.apk",
+  "sha256": "e3add85bad652c974891c6c6c54fd74fcc7b25d2eb6492fa5c8716f21cf1ade4",
+  "notes": "Con la marcha atrás puesta el launcher no dibuja nada sobre la cámara. Maps ya no queda encima de otras apps y se cierra antes de actualizar."
 }
