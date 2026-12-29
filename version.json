@@ -1,7 +1,7 @@
 {
-  "code": 149,
-  "name": "1.7.0",
-  "file": "OBD-Deck-1.7.0.apk",
-  "sha256": "6dd92b6f9f59cfe90eef5711c6488e26d04657d66227729cdf58fa2835e94576",
-  "notes": "Control de brillo (botón del sol), nombres de consumo más claros, botones para poner en cero VIAJE y TRIP, 12 colores y color propio de 0 a 255."
+  "code": 150,
+  "name": "1.8.0",
+  "file": "OBD-Deck-1.8.0.apk",
+  "sha256": "d9766a4b2f80afedcb5bdeb8a42d82572312ff7413b919cf57f5291941aecea8",
+  "notes": "Un perfil para cada conductor: al decir tu nombre vuelven tus colores, apps, datos, brillo y música. Los cambios se guardan solos."
 }
