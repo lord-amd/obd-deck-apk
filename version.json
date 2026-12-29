@@ -1,7 +1,7 @@
 {
-  "code": 148,
-  "name": "1.6.8",
-  "file": "OBD-Deck-1.6.8.apk",
-  "sha256": "4a323643e478c19ff1416de0191553d4fb33993f36bee8508a1ecaa539549aa5",
-  "notes": "Cierra YouTube cuando queda de fondo sin usarse, así no le saca procesador a Maps. No lo toca si está a la vista, en un recuadro o sonando. Se apaga en Ajustes → Permisos y sistema."
+  "code": 149,
+  "name": "1.7.0",
+  "file": "OBD-Deck-1.7.0.apk",
+  "sha256": "6dd92b6f9f59cfe90eef5711c6488e26d04657d66227729cdf58fa2835e94576",
+  "notes": "Control de brillo (botón del sol), nombres de consumo más claros, botones para poner en cero VIAJE y TRIP, 12 colores y color propio de 0 a 255."
 }
