@@ -1,7 +1,7 @@
 {
-  "code": 154,
-  "name": "1.9.2",
-  "file": "OBD-Deck-1.9.2.apk",
-  "sha256": "b70f386bd86365dd4bb490548c419466cc100c6ba719e8633a9c335976097313",
-  "notes": "Voces nuevas: fallas del motor, service, batería, alternador, nafta y hielo. Hay que cargar el paquete de voz nuevo."
+  "code": 155,
+  "name": "1.10.0",
+  "file": "OBD-Deck-1.10.0.apk",
+  "sha256": "1dedf4d3a5d8ad0317ef8f836e585aa9113974d07ed5a905558fd9e624646c5e",
+  "notes": "Pedidos por voz: botón de micrófono y opción de escuchar siempre (Hey KITT). Reconoce mejor los nombres: los ruiditos ya no cierran el micrófono."
 }
