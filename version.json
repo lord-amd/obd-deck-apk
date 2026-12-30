@@ -1,7 +1,7 @@
 {
-  "code": 152,
-  "name": "1.9.0",
-  "file": "OBD-Deck-1.9.0.apk",
-  "sha256": "7e88934123b038caeffd1a81460425167f7891f4357ad830b3be9ad6e53bced7",
-  "notes": "Botón de resumen de problemas: fallas del motor, mezcla, batería, alternador y service. Ocho datos nuevos para agregar. Maps ya no queda encima de Ajustes."
+  "code": 153,
+  "name": "1.9.1",
+  "file": "OBD-Deck-1.9.1.apk",
+  "sha256": "b5a0031d822dc0ec351366160235cb8dd6c020fd45b920e7db3133d7fb185952",
+  "notes": "Pregunta el nombre solo si la radio estuvo apagada 8 horas o más, y ya no se repite con la marcha atrás. Barra de descarga de la actualización."
 }
