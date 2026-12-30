@@ -1,7 +1,7 @@
 {
-  "code": 155,
-  "name": "1.10.0",
-  "file": "OBD-Deck-1.10.0.apk",
-  "sha256": "1dedf4d3a5d8ad0317ef8f836e585aa9113974d07ed5a905558fd9e624646c5e",
-  "notes": "Pedidos por voz: botón de micrófono y opción de escuchar siempre (Hey KITT). Reconoce mejor los nombres: los ruiditos ya no cierran el micrófono."
+  "code": 156,
+  "name": "1.10.1",
+  "file": "OBD-Deck-1.10.1.apk",
+  "sha256": "94f5c8ec3447d36330eb3c77e92ca2b21c455bbceac6596f79183bcc0fd219a1",
+  "notes": "Contesta con tus voces a los pedidos: Dime, Hecho, Aquí tienes el mapa. Ya no dice que hizo algo si no pudo."
 }
